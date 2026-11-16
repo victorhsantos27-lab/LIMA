@@ -1,0 +1,148 @@
+body {
+    font-family:Arial, sans-serif;
+    margin: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2{
+    margin-top: 40px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+.container-flex {
+    display: flex;
+    background-color: black;
+    gap: 10px;
+}
+
+.item-flex {
+    background-color: rgb(76, 76, 202);
+    padding: 20px;
+} 
+
+.direcao-linha {
+    flex-direction: row;
+}
+.direcao-coluna {
+    flex-direction: column;
+}
+
+.wrap {
+    flex-wrap:wrap;
+}
+.nowrap {
+    flex-wrap: nowrap;
+}
+
+.justificar-inicio {
+    justify-content: flex-start;
+}
+.justificar-fim {
+    justify-content: end;
+} 
+.justificar-centro {
+    justify-content: center;
+}
+.justificar-space-between {
+    justify-content: space-between;
+}
+.justificar-space-around {
+    justify-content: space-around;
+}
+.justificar-space-evenly {
+    justify-content: space-evenly;
+}
+
+.alinhar-items .container-flex {
+    height: 300px;
+}
+.alinhar-stretch {
+    align-items: stretch;
+}
+.alinhar-inicio {
+    align-items: start;
+}
+.alinhar-fim {
+    align-items: end;
+}
+.alinhar-centro {
+    align-items: center;
+}
+.alinhar-baseline {
+    align-items: baseline;
+}
+
+.alinhar-conteudo {
+    align-content: center;
+    height: 600px;
+}
+.alinhar-conteudo .caixa {
+    flex: 0 0 30%;
+}
+.caixa {
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.ordem1 {
+    order: 1;
+} 
+.ordem2 {
+    order: 2;
+}
+.ordem3 {
+    order: 3;
+}
+
+.exemplo-grow .item-flex {
+    flex-basis: 100px;
+}
+.crescer1 {
+    flex-grow: 1;
+}
+.crescer2 {
+    flex-grow: 2;
+}
+
+.alinhar-items-individuais .container-flex {
+    height: 300px;
+}
+.self-inicio {
+    align-self: start;
+}
+.self-centro {
+    align-self: center;
+}
+.self-fim {
+    align-self: end;
+} 
+
+.menu-nav {
+    background-color: gray;
+    color: white;
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    gap: 10px;
+}
+a {
+    display: block;
+    color: blue;
+    padding: 14px;
+    text-decoration: none;
+}
+a:hover {
+    background-color: white;
+}
+
+.container-flex {
+    flex-wrap: wrap;
+} 
